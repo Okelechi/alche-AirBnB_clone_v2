@@ -4,7 +4,7 @@ from datetime import datetime
 from fabric.api import env, local, put, run
 import os
 
-env.hosts = ["<IP web-01>", "<IP web-02>"]
+env.hosts = ["3.9.12.5", "13.135.169.133"]
 archive_path = None
 
 
