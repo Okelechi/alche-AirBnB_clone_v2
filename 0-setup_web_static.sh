@@ -16,7 +16,7 @@ echo "<html>
 
 ln -sfn /data/web_static/releases/test/ /data/web_static/current
 
-chown -R ubuntu:ubuntu /data/
+chown -hR ubuntu:ubuntu /data/
 
 if ! grep -q "location /hbnb_static" /etc/nginx/sites-available/default; then
     sed -i '/listen 80 default_server;/a \\n\tlocation /hbnb_static {\n\t\talias /data/web_static/current/;\n\t}' /etc/nginx/sites-available/default
